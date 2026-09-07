@@ -118,7 +118,7 @@ def analyze_password(password):
 
 
 print("\n" + "=" * 55)
-print("          PASSWORD STRENGTH ANALYZER")
+print("PASSWORD STRENGTH ANALYZER")
 print("=" * 55)
 
 password = input("\nEnter a password: ")
@@ -135,7 +135,7 @@ print("\n")
 strength, score, feedback, crack_time = analyze_password(password)
 
 print("-" * 55)
-print("             PASSWORD ANALYSIS REPORT")
+print("PASSWORD ANALYSIS REPORT")
 print("-" * 55)
 
 print(f"Password Length : {len(password)} characters")
